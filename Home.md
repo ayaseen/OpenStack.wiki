@@ -9,6 +9,7 @@ In this guide We will install **OpenStack Neuton (RDO release)** on 4 nodes (con
 * Compute01 node public IP (may consider management network)(_eth0_): 99.222.111.33
 * Ceph node osd01 public IP (_eth0_): 99.222.111.34
 * Ceph node osd02 public IP (_eth0_): 99.222.111.35
+* Private network named eth0.100 will explain later.
 
 Note: we use only one NIC lan port with vlan configuration to support as much as require.
 
