@@ -13,6 +13,6 @@ In this guide We will install **OpenStack Neuton (RDO release)** on 4 nodes (con
 
 Note: we use only one NIC lan port with vlan configuration to support as much as require.
 
-
+![](https://github.com/ayaseen/OpenStack/blob/master/OpenStack.png?raw=true)
 
 
